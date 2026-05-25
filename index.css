@@ -4,13 +4,19 @@
   box-sizing:border-box;
 }
 body{
+  margin:0;
   height:100vh;
+  display:flex;
+  justify-content:center;
   align-items:center;
   background:#0f172a;
 }
 .container{
   display:flex;
+  justify-content:center;
+  align-items:center;
   gap:30px;
+  flex-wrap:wrap;
 }
 .btn1{
   padding:15px 35px;
