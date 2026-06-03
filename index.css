@@ -23,7 +23,7 @@ body{
   border:none;
   border-radius:40px;
   background:linear-gradient(45deg,#ff416c,#ff4b2b);
-  color:white;
+  color:rgba(255, 255, 255, 0.896);
   font-size:18px;
   cursor:pointer;
   transition:0.4s;
